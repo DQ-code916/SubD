@@ -39,7 +39,7 @@ pip install -r requirements.txt
 - `expr/classification.py`: implementation of downstream classification
 - `data/`: input datasets
 - `results/`: directory for storing mining results
-- `Appendix.pdf`: appendix of the paper, including the proofs of Propositions 3.2, 3.3, 4.3, 4.4, 5.1, 5.2, 5.4, 5.5, 6.3, and 6.4
+- `Appendix.pdf`: appendix of the paper, including the proofs of Propositions 1--10
 - `requirements.txt`: Python dependencies
 
 
